@@ -1,9 +1,18 @@
-[<p align="center"><img  src="https://d3keuzeb2crhkn.cloudfront.net/hackerrank/assets/styleguide/logo_wordmark-f5c5eb61ab0a154c3ed9eda24d0b9e31.svg" width="300" height="90"></p>](https://www.hackerrank.com/bishalgupta7?hr_r=1)                                                    
-<h1 align="center">Hackerank-RegexPractice-Solutions</h1>
+<p align="center">
+  <a href="https://www.hackerrank.com/bishalgupta7?hr_r=1">
+    <img
+      src="https://d3keuzeb2crhkn.cloudfront.net/hackerrank/assets/styleguide/logo_wordmark-f5c5eb61ab0a154c3ed9eda24d0b9e31.svg"
+      width="300"
+      alt="HackerRank Logo"
+    />
+  </a>
+</p>
+
+<h1 align="center">HackerRank - Regex Practice Solutions</h1>
 
 _Resources:_
 
-i)[Oracle](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)
+[Oracle](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html)
 
 _\*Solutions are coded using Java 8_
 
