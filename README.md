@@ -1,8 +1,9 @@
 <p align="center">
   <a href="https://www.hackerrank.com/bishalgupta7?hr_r=1">
     <img
-      src="https://d3keuzeb2crhkn.cloudfront.net/hackerrank/assets/styleguide/logo_wordmark-f5c5eb61ab0a154c3ed9eda24d0b9e31.svg"
-      width="300"
+      src="https://upload.wikimedia.org/wikipedia/commons/6/65/HackerRank_logo.png"
+      width="85"
+      height="85"
       alt="HackerRank Logo"
     />
   </a>
